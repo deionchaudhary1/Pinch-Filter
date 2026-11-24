@@ -6,7 +6,7 @@ import sys
 
 
 ###############
-#BOX FUNCTIONS#
+#BOX FUNCTIONS#gi
 ###############
 
 def gaussBlur(frame, top_left, bottom_right):
