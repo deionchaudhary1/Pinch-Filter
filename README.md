@@ -43,8 +43,9 @@ By pinching with both hands, users can define a bounding box on the webcam feed 
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/pinch-filter.git
-cd pinch-filter
+git clone https://github.com/deionchaudhary1/Pinch-Filter.git
+cd Pinch-Filter
+```
 
 Create and activate a virtual environment (recommended):
 
@@ -62,7 +63,7 @@ pip install -r requirements.txt
 Run the application
 
 ```bash
-python pinch_filter.py
+python pinch.py
 ```
 
 ## Controls and Effects
